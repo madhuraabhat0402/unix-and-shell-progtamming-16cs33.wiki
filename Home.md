@@ -22,3 +22,6 @@ Do not print effective rights comments.
 Skip files that only have the base ACL entries (owner, group, others).
 -R, --recursive
 List the ACLs of all files and directories recursively.
+
+
+![](https://github.com/madhuraabhat0402/unix-and-shell-progtamming-16cs33/blob/master/Ubuntu%2064-bit-2018-09-23-21-50-42.png)
