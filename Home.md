@@ -1,7 +1,12 @@
  the unix-and-shell-progtamming-16cs33 
+
 NAME
+
 getfacl - get file access control lists  
+
+
 SYNOPSIS
+
 getfacl [-aceEsRLPtpndvh] file ...
 
 getfacl [-aceEsRLPtpndvh] -
@@ -20,12 +25,16 @@ Process with search access to a file (i.e., processes with read access to the co
 
  -c, --omit-header
 Do not display the comment header (the first three lines of each file's output).
+
 -e, --all-effective
 Print all effective rights comments, even if identical to the rights defined by the ACL entry.
+
 -E, --no-effective
 Do not print effective rights comments.
+
 -s, --skip-base
 Skip files that only have the base ACL entries (owner, group, others).
+
 -R, --recursive
 List the ACLs of all files and directories recursively.
 
